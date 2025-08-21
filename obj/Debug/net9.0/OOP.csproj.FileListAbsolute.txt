@@ -1,0 +1,14 @@
+/home/rodrigo/Documents/UTFPR/OOP/bin/Debug/net9.0/OOP
+/home/rodrigo/Documents/UTFPR/OOP/bin/Debug/net9.0/OOP.deps.json
+/home/rodrigo/Documents/UTFPR/OOP/bin/Debug/net9.0/OOP.runtimeconfig.json
+/home/rodrigo/Documents/UTFPR/OOP/bin/Debug/net9.0/OOP.dll
+/home/rodrigo/Documents/UTFPR/OOP/bin/Debug/net9.0/OOP.pdb
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.GeneratedMSBuildEditorConfig.editorconfig
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.AssemblyInfoInputs.cache
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.AssemblyInfo.cs
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.csproj.CoreCompileInputs.cache
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.dll
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/refint/OOP.dll
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.pdb
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.genruntimeconfig.cache
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/ref/OOP.dll
