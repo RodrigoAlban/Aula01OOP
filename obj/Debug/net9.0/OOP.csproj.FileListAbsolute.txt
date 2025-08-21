@@ -12,3 +12,4 @@
 /home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.pdb
 /home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.genruntimeconfig.cache
 /home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/ref/OOP.dll
+/home/rodrigo/Documents/UTFPR/OOP/obj/Debug/net9.0/OOP.sourcelink.json
